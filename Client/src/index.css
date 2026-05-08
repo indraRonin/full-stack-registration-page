@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Changa+One:ital@0;1&display=swap');
+
+body{
+  background-color: #F5F3FF;
+}
+h1{
+    font-family: "Changa One", sans-serif;
+    font-weight: 200;
+    font-size: 30px;
+    text-align: center;
+}
+
+h2{
+    font-family: "Changa One", sans-serif;
+    font-weight: 500;
+    font-size: 35px;
+    color: whitesmoke;
+
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 50vh;
+    background-color: #e94545;
+    border-radius: 12px;
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0px 10px 20px 5px rgba(0, 0, 0, 0.2);
+}
+
+.myForm{
+    display: flex;
+    justify-content: center;
+}
+
+
+.label-tag{
+  font-family: "Changa One", sans-serif;
+  font-weight: 200;
+  font-size: 30px;
+  display: flex;
+  align-items: left;
+  color: whitesmoke;
+}
+
+.submit-btn{
+  font-family: "Changa One", sans-serif;
+  background-color: rgb(16, 167, 236);
+  border-radius: 20px;
+  font-size: 30px;
+  font-weight: 200;
+  color: white;
+  /* box-shadow: 0 8px 16px 0 rgba(0,0,0,0.6); */
+  cursor: pointer;
+
+}
+
+.submit-btn:hover{
+  box-shadow: 0 8px 16px 0 rgba(0,0,0,0.6);;
+  font-weight: bold;
+  transition:  0.3s;
+  color: black;
+}
+
+.input-elements{
+  border-radius: 20px;
+  padding: 8px;
+}
+
+.input-elements::placeholder {
+  font-size: 14px;
+  font-style: italic;
+  color: #9CA3AF;
+}
